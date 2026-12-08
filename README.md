@@ -50,6 +50,26 @@ Benvenuto nel mio repository hub personale! Qui trovi tutte le mie applicazioni 
 
 ---
 
+<!-- SPITE:START -->
+### 😈 SPITE (Solvable Platformer Induced by Trap Evolution)
+> *Platformer 2D per PC ispirato ai giochi "trappola": un Agente Ambiente addestrato con RL piazza trappole sempre più subdole, un verificatore A* garantisce che ogni livello abbia una soluzione.*
+
+| Dettaglio | Informazione |
+| :--- | :--- |
+| **Versione attuale** | `v0.1.3` |
+| **Requisiti minimi** | Windows 10/11 64 bit; tastiera o gamepad PlayStation/Xbox |
+| **Tecnologie** | Unity 6, C#, Reinforcement Learning (PPO, PAIRED, bandit, Q-learning), A* |
+| **Zip portabile** | [⬇️ SPITE-windows-v0.1.3-4.zip](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.1.3-4/SPITE-windows-v0.1.3-4.zip) |
+| **Installer Windows** | [⬇️ SPITE-setup-v0.1.3-4.exe](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.1.3-4/SPITE-setup-v0.1.3-4.exe) |
+
+#### Funzionalità principali:
+- 🧠 **Generatore RL di trappole** con training PAIRED su Kaggle/Colab e adattamento online al giocatore.
+- ✅ **Risolvibilità garantita**: ogni livello ha un certificato A* rieseguito sulla fisica reale.
+- 🎮 **Campagna, Infinita, Spettatore AI ed Editor** con tastiera e gamepad.
+<!-- SPITE:END -->
+
+---
+
 ## 📥 Come Installare gli APK su Android
 
 1. Scarica il file `.apk` dalla tabella qui sopra o dalla sezione [Releases](../../releases).
