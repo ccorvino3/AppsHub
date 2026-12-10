@@ -1,10 +1,10 @@
-# 📱 Apps Hub
+# 🚀 Apps Hub
 
-Benvenuto nel mio repository hub personale! Qui trovi tutte le mie applicazioni Android, i dettagli sulle funzionalità, i link diretti per scaricare gli ultimi file **APK** ufficiali e i changelog completi.
+Benvenuto nel mio repository hub personale! Qui trovi tutte le mie applicazioni **Android** e **PC Desktop**, i dettagli sulle funzionalità, i link diretti per scaricare le ultime release ufficiali (**APK**, **installer Windows** e **archivi portabili**) e i changelog completi.
 
 ---
 
-## 🚀 Le Mie Applicazioni
+## 📱 Applicazioni Android
 
 ### 🎬 TRACE (Watched Tracker)
 > *Traccia film, serie TV, anime, manga, libri e videogiochi con statistiche avanzate, assistente vocale AI e supporto offline.*
@@ -49,6 +49,8 @@ Benvenuto nel mio repository hub personale! Qui trovi tutte le mie applicazioni 
 
 ---
 
+## 💻 Applicazioni PC Desktop
+
 <!-- SPITE:START -->
 ### 😈 SPITE (Solvable Platformer Induced by Trap Evolution)
 > *Platformer 2D per PC ispirato ai giochi "trappola": un Agente Ambiente addestrato con RL piazza trappole sempre più subdole, un verificatore A* garantisce che ogni livello abbia una soluzione.*
@@ -69,14 +71,28 @@ Benvenuto nel mio repository hub personale! Qui trovi tutte le mie applicazioni 
 
 ---
 
-## 📥 Come Installare gli APK su Android
+## 📥 Come Installare le Applicazioni
 
-1. Scarica il file `.apk` dalla tabella qui sopra o dalla sezione [Releases](../../releases).
+### 📱 Android (APK)
+
+1. Scarica il file `.apk` dalla tabella dell'app qui sopra o dalla sezione [Releases](../../releases).
 2. Apri il file scaricato tramite le notifiche o il gestore file del telefono.
 3. Se richiesto da Android, consenti l'installazione da *"Origini sconosciute"* per il browser o gestore file utilizzato.
 4. Premi **Installa** e avvia l'applicazione.
 
+### 💻 PC Desktop (Windows)
+
+Puoi scegliere tra due modalità dalla tabella dell'app qui sopra o dalla sezione [Releases](../../releases):
+
+- **Installer Windows (`.exe`)**:
+  1. Scarica ed esegui il file installer (`.exe`).
+  2. Se **Windows Defender SmartScreen** mostra un avviso (eseguibile non firmato con certificato commerciale), clicca su **Ulteriori informazioni** → **Esegui comunque**.
+  3. Segui la procedura guidata per completare l'installazione e avvia l'applicazione dal menu Start o dal desktop.
+- **Versione portabile (`.zip`)**:
+  1. Scarica l'archivio `.zip` ed estrai l'intero contenuto in una cartella a tua scelta.
+  2. Avvia direttamente il file `.exe` all'interno della cartella estratta (nessuna installazione richiesta).
+
 ---
 
 ## 🛡️ Sicurezza e Integrità
-Tutti gli APK presenti nelle Release sono compilati direttamente tramite pipeline automatizzate di **GitHub Actions** a partire dal codice sorgente, garantendo file puliti, sicuri e privi di modifiche di terze parti.
+Tutti i file presenti nelle Release (APK per Android, installer `.exe` e archivi `.zip` portabili per Windows) sono compilati direttamente a partire dal codice sorgente tramite build e pipeline automatizzate (come **GitHub Actions**), garantendo pacchetti ufficiali, puliti e privi di modifiche di terze parti.
