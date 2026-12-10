@@ -14,8 +14,7 @@ Benvenuto nel mio repository hub personale! Qui trovi tutte le mie applicazioni 
 | **Versione attuale** | `v0.1.45` |
 | **Requisiti minimi** | Android 8.0 (API 26+) |
 | **Tecnologie** | Kotlin, Jetpack Compose, Room, Hilt, Material You, Gemini AI |
-| **Download APK** | [⬇️ Scarica Ultima Release](https://github.com/ccorvino3/WatchedTracker/releases/latest) |
-| **Codice sorgente** | [Watched-Tracker](https://github.com/ccorvino3/WatchedTracker) |
+| **Download APK** | [⬇️ Scarica Ultima Release](https://github.com/ccorvino3/AppsHub/releases?q=trace&expanded=true) |
 
 #### Funzionalità principali:
 - 📊 **Statistiche e Wrapped**: grafici dettagliati, riepiloghi mensili/annuali condivisibili e sfide personalizzate.
