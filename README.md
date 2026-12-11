@@ -49,6 +49,25 @@ Benvenuto nel mio repository hub personale! Qui trovi tutte le mie applicazioni 
 
 ---
 
+<!-- SPITE-ANDROID:START -->
+### 😈 SPITE (Solvable Platformer Induced by Trap Evolution)
+> *La stessa versione del gioco per PC, su telefono e tablet: comandi a sfioramento, risparmio batteria e tutte le impostazioni identiche alle altre piattaforme.*
+
+| Dettaglio | Informazione |
+| :--- | :--- |
+| **Versione attuale** | `v0.2.14` |
+| **Requisiti minimi** | Android 8.0 (API 26+), ARM64; orientamento orizzontale |
+| **Tecnologie** | Unity 6, C#, IL2CPP, Reinforcement Learning (PPO, bandit, Q-learning), A* |
+| **APK Android (telefono e tablet)** | [⬇️ SPITE-android-v0.2.14-19.apk](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.2.14-19/SPITE-android-v0.2.14-19.apk) |
+
+#### Funzionalità principali:
+- 📱 **Comandi a sfioramento** con dimensione, trasparenza e modalità mancino regolabili; gamepad Bluetooth e tastiera restano supportati.
+- 🔋 **Risparmio batteria**: limite dei fotogrammi e profondità di verifica ridotta, senza cambiare la fisica (sempre 60 passi al secondo).
+- 🧠 **Stesse funzioni del PC**: campagna da 144 livelli, Infinita, Spettatore AI, editor, voce, statistiche e impostazioni identiche.
+<!-- SPITE-ANDROID:END -->
+
+---
+
 ## 💻 Applicazioni PC Desktop
 
 <!-- SPITE:START -->
@@ -57,16 +76,17 @@ Benvenuto nel mio repository hub personale! Qui trovi tutte le mie applicazioni 
 
 | Dettaglio | Informazione |
 | :--- | :--- |
-| **Versione attuale** | `v0.2.12` |
+| **Versione attuale** | `v0.2.14` |
 | **Requisiti minimi** | Windows 10/11 64 bit; tastiera o gamepad PlayStation/Xbox |
 | **Tecnologie** | Unity 6, C#, Reinforcement Learning (PPO, PAIRED, bandit, Q-learning), A* |
-| **Zip portabile** | [⬇️ SPITE-windows-v0.2.12-17.zip](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.2.12-17/SPITE-windows-v0.2.12-17.zip) |
-| **Installer Windows** | [⬇️ SPITE-setup-v0.2.12-17.exe](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.2.12-17/SPITE-setup-v0.2.12-17.exe) |
+| **Zip portabile** | [⬇️ SPITE-windows-v0.2.14-19.zip](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.2.14-19/SPITE-windows-v0.2.14-19.zip) |
+| **Installer Windows** | [⬇️ SPITE-setup-v0.2.14-19.exe](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.2.14-19/SPITE-setup-v0.2.14-19.exe) |
 
 #### Funzionalità principali:
 - 🧠 **Generatore RL di trappole** con training PAIRED su Kaggle/Colab e adattamento online al giocatore.
 - ✅ **Risolvibilità garantita**: ogni livello ha un certificato A* rieseguito sulla fisica reale.
 - 🎮 **Campagna, Infinita, Spettatore AI ed Editor** con tastiera e gamepad.
+- 📱 **Anche su Android**: telefono e tablet con le stesse funzioni e impostazioni (vedi la sezione Android).
 <!-- SPITE:END -->
 
 ---
