@@ -57,11 +57,11 @@ Benvenuto nel mio repository hub personale! Qui trovi tutte le mie applicazioni 
 
 | Dettaglio | Informazione |
 | :--- | :--- |
-| **Versione attuale** | `v0.2.11` |
+| **Versione attuale** | `v0.2.12` |
 | **Requisiti minimi** | Windows 10/11 64 bit; tastiera o gamepad PlayStation/Xbox |
 | **Tecnologie** | Unity 6, C#, Reinforcement Learning (PPO, PAIRED, bandit, Q-learning), A* |
-| **Zip portabile** | [⬇️ SPITE-windows-v0.2.11-16.zip](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.2.11-16/SPITE-windows-v0.2.11-16.zip) |
-| **Installer Windows** | [⬇️ SPITE-setup-v0.2.11-16.exe](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.2.11-16/SPITE-setup-v0.2.11-16.exe) |
+| **Zip portabile** | [⬇️ SPITE-windows-v0.2.12-17.zip](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.2.12-17/SPITE-windows-v0.2.12-17.zip) |
+| **Installer Windows** | [⬇️ SPITE-setup-v0.2.12-17.exe](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.2.12-17/SPITE-setup-v0.2.12-17.exe) |
 
 #### Funzionalità principali:
 - 🧠 **Generatore RL di trappole** con training PAIRED su Kaggle/Colab e adattamento online al giocatore.
