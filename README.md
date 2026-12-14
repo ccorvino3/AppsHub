@@ -55,10 +55,10 @@ Benvenuto nel mio repository hub personale! Qui trovi tutte le mie applicazioni 
 
 | Dettaglio | Informazione |
 | :--- | :--- |
-| **Versione attuale** | `v0.2.22` |
+| **Versione attuale** | `v0.2.23` |
 | **Requisiti minimi** | Android 8.0 (API 26+), ARM64; orientamento orizzontale |
 | **Tecnologie** | Unity 6, C#, IL2CPP, Reinforcement Learning (PPO, bandit, Q-learning), A* |
-| **APK Android (telefono e tablet)** | [⬇️ SPITE-android-v0.2.22-27.apk](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.2.22-27/SPITE-android-v0.2.22-27.apk) |
+| **APK Android (telefono e tablet)** | [⬇️ SPITE-android-v0.2.23-28.apk](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.2.23-28/SPITE-android-v0.2.23-28.apk) |
 
 #### Funzionalità principali:
 - 📱 **Comandi a sfioramento** con dimensione, trasparenza e modalità mancino regolabili; gamepad Bluetooth e tastiera restano supportati.
@@ -76,11 +76,11 @@ Benvenuto nel mio repository hub personale! Qui trovi tutte le mie applicazioni 
 
 | Dettaglio | Informazione |
 | :--- | :--- |
-| **Versione attuale** | `v0.2.22` |
+| **Versione attuale** | `v0.2.23` |
 | **Requisiti minimi** | Windows 10/11 64 bit; tastiera o gamepad PlayStation/Xbox |
 | **Tecnologie** | Unity 6, C#, Reinforcement Learning (PPO, PAIRED, bandit, Q-learning), A* |
-| **Zip portabile** | [⬇️ SPITE-windows-v0.2.22-27.zip](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.2.22-27/SPITE-windows-v0.2.22-27.zip) |
-| **Installer Windows** | [⬇️ SPITE-setup-v0.2.22-27.exe](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.2.22-27/SPITE-setup-v0.2.22-27.exe) |
+| **Zip portabile** | [⬇️ SPITE-windows-v0.2.23-28.zip](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.2.23-28/SPITE-windows-v0.2.23-28.zip) |
+| **Installer Windows** | [⬇️ SPITE-setup-v0.2.23-28.exe](https://github.com/ccorvino3/AppsHub/releases/download/spite-v0.2.23-28/SPITE-setup-v0.2.23-28.exe) |
 
 #### Funzionalità principali:
 - 🧠 **Generatore RL di trappole** con training PAIRED su Kaggle/Colab e adattamento online al giocatore.
